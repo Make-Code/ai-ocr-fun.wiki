@@ -4,4 +4,8 @@ Once the software is setup (or before) assemble kit with camera and attach to th
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/43555121012/in/album-72157699398710985/" title="IMG_6835"><img src="https://farm1.staticflickr.com/915/43555121012_6524e673dc_z.jpg" width="640" height="479" alt="IMG_6835"></a>
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/43602310441/in/album-72157699398710985/" title="IMG_6834"><img src="https://farm1.staticflickr.com/931/43602310441_2e00a695b5_z.jpg" width="640" height="533" alt="IMG_6834"></a>
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/43555121742/in/album-72157699398710985/" title="IMG_6833"><img src="https://farm1.staticflickr.com/854/43555121742_4f58a5d59a_z.jpg" width="640" height="640" alt="IMG_6833"></a>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/43555121742/in/album-72157699398710985/" title="IMG_6833"><img src="https://farm1.staticflickr.com/854/43555121742_4f58a5d59a_z.jpg" width="640" height="640" alt="IMG_6833"></a> 
+
+An example image from the Pi camera is below:
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/28715475907/in/album-72157699398710985/" title="imgcap_000"><img src="https://farm1.staticflickr.com/941/28715475907_b52c5969ba_z.jpg" width="640" height="360" alt="imgcap_000"></a>
