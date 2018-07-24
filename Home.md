@@ -28,5 +28,5 @@ We will skip the software setup for Raspberry Pi. We were able to use the VNC fe
 
 Once the software is setup (or before) assemble kit with camera and attach to the crate as shown below. The Pi is attached using command strips; the whiteboard is just held against the case wall for easy removal, writing and erasing. Note that I used a test camera program to gauge the field of view and drew a rectangle within the field of view on the whiteboard.
 
-
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/albums/72157699398710985" title="Raspberry Pi in Crate"><img src="https://farm1.staticflickr.com/915/43555121012_6524e673dc_z.jpg" width="640" height="479" alt="Raspberry Pi in Crate"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
