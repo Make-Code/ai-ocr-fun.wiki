@@ -22,6 +22,8 @@ Procure the following parts:
 
 Total: approx US $260
 
-# Part 1: Setup the hardware
+# Step 1: Setup the hardware
 
+We will skip the software setup for Raspberry Pi. We were able to use the VNC feature to use a regular laptop to work on the Pi without using a dedicated monitor, mouse, and keyboard after initial setup using an existing TV as the display.
 
+Once the software is setup (or before) assemble kit with camera and attach to the crate as shown below.
