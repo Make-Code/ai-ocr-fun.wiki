@@ -30,4 +30,4 @@ Once the software is setup (or before) assemble kit with camera and attach to th
 
 ![](https://flic.kr/p/29mPo3h)
 ![](https://flic.kr/p/29qZeP8)
-![](https://flic.kr/p/29mPofS)
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/43555121742/in/album-72157699398710985/" title="IMG_6833"><img src="https://farm1.staticflickr.com/854/43555121742_4f58a5d59a_z.jpg" width="640" height="640" alt="IMG_6833"></a>
