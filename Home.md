@@ -10,9 +10,13 @@ Procure the following parts:
 
 2. Raspberry Pi Camera - 8 Megapixel (V2) Camera [approx $30]: https://www.canakit.com/raspberry-pi-camera-v2-8mp.html
 
-3. Command Strips for attaching Rasp Pi to Box (approx $6]: https://www.staples.com/Command-Small-Picture-Hanging-Strips-White-4-Pack/product_564089
+3. Command Strips for attaching Rasp Pi to Box [approx $6]: https://www.staples.com/Command-Small-Picture-Hanging-Strips-White-4-Pack/product_564089
 
-4. 
+4. Staples File Storage Crate [approx $10]: https://www.staples.com/Staples-File-Storage-Crates-Letter-or-Legal-Size-Hanging-Files-0261STFR-06/product_498606
+
+5. Staples 8.5 in x 11 in dry erase board [approx $12]: https://www.staples.com/Quartet-Dry-Erase-Board-8-5-x-11-Assorted-Color-Frame-Shorty-Marker-Included-85114-BL/product_220487
+
+Total: approx US $140
 
 # Part 1: Setup the hardware
 
