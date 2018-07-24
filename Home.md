@@ -16,7 +16,11 @@ Procure the following parts:
 
 5. Staples 8.5 in x 11 in dry erase board [approx $12]: https://www.staples.com/Quartet-Dry-Erase-Board-8-5-x-11-Assorted-Color-Frame-Shorty-Marker-Included-85114-BL/product_220487
 
-Total: approx US $140
+6. USB Keyboard and Mouse [approx $20]
+
+7. HDMI Cable and Monitor [approx $100]
+
+Total: approx US $260
 
 # Part 1: Setup the hardware
 
