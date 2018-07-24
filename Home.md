@@ -26,4 +26,7 @@ Total: approx US $260
 
 We will skip the software setup for Raspberry Pi. We were able to use the VNC feature to use a regular laptop to work on the Pi without using a dedicated monitor, mouse, and keyboard after initial setup using an existing TV as the display.
 
-Once the software is setup (or before) assemble kit with camera and attach to the crate as shown below.
+Once the software is setup (or before) assemble kit with camera and attach to the crate as shown below. The Pi is attached using command strips; the whiteboard is just held against the case wall for easy removal, writing and erasing. Note that I used a test camera program to gauge the field of view and drew a rectangle within the field of view on the whiteboard.
+
+
+
