@@ -10,7 +10,10 @@ An example image from the Pi camera is below:
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/28715475907/in/album-72157699398710985/" title="imgcap_000"><img src="https://farm1.staticflickr.com/941/28715475907_b52c5969ba_z.jpg" width="640" height="360" alt="imgcap_000"></a>
 
-As you can see the picture is a little blurry. Adjust the camera lens using the provided hand wrench.
+As you can see the picture is a little blurry. Adjust the camera lens using the provided hand wrench, ...
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/45650962975/in/album-72157699398710985/" title="Adjusting PiCamera Focus"><img src="https://farm8.staticflickr.com/7902/45650962975_cc7f723c97_z.jpg" width="480" height="640" alt="Adjusting PiCamera Focus"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/45650962975/in/album-72157699398710985/" title="Adjusting PiCamera Focus"><img src="https://farm8.staticflickr.com/7902/45650962975_cc7f723c97_z.jpg" width="480" height="640" alt="Adjusting PiCamera Focus"></a>
 
+... until you get a well-focused picture:
+
+<img src="https://github.com/Make-Code/ai-ocr-fun/blob/master/misc_scripts/four/imgcap_198.jpg" width="480" height="640" alt="Adjusting PiCamera Focus"></a>
