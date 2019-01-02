@@ -16,4 +16,4 @@ As you can see the picture is a little blurry. Adjust the camera lens using the 
 
 ... until you get a well-focused picture:
 
-<img src="https://github.com/Make-Code/ai-ocr-fun/blob/master/misc_scripts/four/imgcap_198.jpg" width="1280" height="720" alt="Adjusting PiCamera Focus"/>
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/88071084@N00/31624022397/in/dateposted-public/" title="Captured Image 4"><img src="https://farm8.staticflickr.com/7844/31624022397_864f3e49c8_z.jpg" width="640" height="360" alt="Captured Image 4"></a>
